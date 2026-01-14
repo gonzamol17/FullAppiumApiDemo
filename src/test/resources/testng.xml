@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="End to End flow">
+        <classes>
+            <class name="tests.ECommerceTc3TestHybrid"/>
+        </classes>
+    </test>
+    <test name="Full the form">
+        <classes>
+            <class name="tests.TestDataProvider"/>
+        </classes>
+    </test>
+</suite>
