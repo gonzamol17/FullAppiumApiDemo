@@ -13,7 +13,7 @@ import java.net.MalformedURLException;
 import static io.qameta.allure.Allure.step;
 
 
-public class test_Accessibility_NodeQuerying_VerifyingCheckboxIsTrue extends AndroidBaseTest {
+public class TestAccessibilityNodeQueryingVerifyingCheckboxIsTrue extends AndroidBaseTest {
     HomePage hp;
     AccessibilityPage ap;
     AccessibilityNodeQueryingPage aqp;

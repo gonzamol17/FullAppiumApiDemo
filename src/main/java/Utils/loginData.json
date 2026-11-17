@@ -1,0 +1,32 @@
+[
+  {
+    "user": "Pedro",
+    "pass": "pedro123",
+    "expectedMsg": "Invalid login credentials, please try again"
+  },
+  {
+    "user": "Pedro",
+    "pass": "correctPass",
+    "expectedMsg": "Invalid login credentials, please try again"
+  },
+  {
+    "user": "correctUser",
+    "pass": "pedro123",
+    "expectedMsg": "Invalid login credentials, please try again"
+  },
+  {
+    "user": "",
+    "pass": "",
+    "expectedMsg": "Invalid login credentials, please try again"
+  },
+  {
+    "user": "",
+    "pass": "correctPass",
+    "expectedMsg": "Invalid login credentials, please try again"
+  },
+  {
+    "user": "correctUser",
+    "pass": "",
+    "expectedMsg": "Invalid login credentials, please try again"
+  }
+]

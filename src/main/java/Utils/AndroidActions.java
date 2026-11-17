@@ -3,9 +3,13 @@ package Utils;
 import com.google.common.collect.ImmutableMap;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.AndroidDriver;
+import io.appium.java_client.android.nativekey.AndroidKey;
+import io.appium.java_client.android.nativekey.KeyEvent;
+import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.remote.RemoteWebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
@@ -42,6 +46,37 @@ public class AndroidActions extends AppiumUtils{
 
     }
 
+    public void goBack() {
+        driver.navigate().back();
+        //este es la forma nativa por si .back() no funciona
+        //((AndroidDriver) driver).pressKey(
+        //        new KeyEvent(AndroidKey.BACK)
+        //);
+
+    }
+
+    public void scrollDown() {
+
+        ((JavascriptExecutor) driver).executeScript(
+                "mobile: scrollGesture",
+                ImmutableMap.of(
+                        "left", 100,
+                        "top", 300,
+                        "width", 500,
+                        "height", 1200,
+                        "direction", "down",
+                        "percent", 0.8
+                )
+        );
+    }
+
+    public void allowLocationOnlyThisTime() {
+
+        By permissionButton = AppiumBy.androidUIAutomator(
+                "new UiSelector().textMatches(\"(?i)Only this time|Solo esta vez\")"
+        );
+        wait.until(ExpectedConditions.elementToBeClickable(permissionButton)).click();
+    }
 
 
 

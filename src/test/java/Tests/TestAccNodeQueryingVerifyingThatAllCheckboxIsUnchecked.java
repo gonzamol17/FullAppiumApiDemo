@@ -9,14 +9,14 @@ import org.testng.annotations.Test;
 import java.net.MalformedURLException;
 import static io.qameta.allure.Allure.step;
 
-public class test_Acc_NodeQuerying_VerifyingThatAllCheckboxIsUnchecked extends AndroidBaseTest {
+public class TestAccNodeQueryingVerifyingThatAllCheckboxIsUnchecked extends AndroidBaseTest {
 
     HomePage hp;
     AccessibilityPage ap;
     AccessibilityNodeQueryingPage aqp;
 
     @Test
-    public void test_Accessibility_VerifyIfCheckboxAreAllChecked() throws MalformedURLException, InterruptedException {
+    public void testAccessibilityVerifyIfCheckboxAreAllUnChecked() throws MalformedURLException, InterruptedException {
 
         step("Accessibility_Node_Querying");
         hp = new HomePage(driver);

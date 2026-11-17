@@ -28,4 +28,7 @@ public class AccessibilityPage extends AndroidActions {
     public void selectAccessibilityNodeQuerying(){
         accessibilityNodeQuery.click();
     }
+
+
+
 }

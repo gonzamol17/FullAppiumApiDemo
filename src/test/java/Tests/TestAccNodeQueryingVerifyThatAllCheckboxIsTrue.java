@@ -9,7 +9,7 @@ import org.testng.annotations.Test;
 import java.net.MalformedURLException;
 import static io.qameta.allure.Allure.step;
 
-public class test_Acc_NodeQuerying_VerifyThatAllCheckboxIsTrue extends AndroidBaseTest {
+public class TestAccNodeQueryingVerifyThatAllCheckboxIsTrue extends AndroidBaseTest {
 
     HomePage hp;
     AccessibilityPage ap;

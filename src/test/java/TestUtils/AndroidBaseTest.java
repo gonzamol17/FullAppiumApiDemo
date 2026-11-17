@@ -66,7 +66,7 @@ public class AndroidBaseTest extends AppiumUtils{
         //options.setChromedriverExecutable("C:\\path\\to\\chromedriver.exe");; // descarga automática de chromedriver
 
         // APK a probar
-        options.setApp(System.getProperty("user.dir")+"/src/test/resources/ApiDemos-debug.apk");
+        options.setApp(System.getProperty("user.dir")+"/src/test/resources/TheApp.apk");
         // Inicializar driver esta opción es para cuando tengo levantado appium manualmente a través de la consola
         //driver = new AndroidDriver(new URL("http://127.0.0.1:4723/"), options);
         //iniciar driver esta opción es para cuando levanto la opción por código que está desde la línea 40 a 43
@@ -90,8 +90,8 @@ public class AndroidBaseTest extends AppiumUtils{
     @BeforeMethod
     public void resetAppBeforeEachTest() {
         if (!firstRun) {
-            driver.terminateApp("io.appium.android.apis");
-            driver.activateApp("io.appium.android.apis");
+            driver.terminateApp("com.appiumpro.the_app");
+            driver.activateApp("com.appiumpro.the_app");
 
             // Re-inicializar page object si es necesario
             //formPage = new FormPage(driver);
