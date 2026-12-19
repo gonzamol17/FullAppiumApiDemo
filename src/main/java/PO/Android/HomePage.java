@@ -44,6 +44,9 @@ public class HomePage extends AndroidActions {
     private WebElement photoDemoOption;
     @AndroidFindBy(uiAutomator = "new UiSelector().text(\"Geolocation Demo\")")
     private WebElement geoLocationDemoOption;
+    @AndroidFindBy(uiAutomator = "new UiSelector().text(\"Picker Demo\")")
+    private WebElement pickerDemoOption;
+
 
 
 
@@ -113,6 +116,11 @@ public class HomePage extends AndroidActions {
     public GeoLocationPage selectGeoLocationDemoOption() {
         geoLocationDemoOption.click();
         return new GeoLocationPage(driver);
+    }
+
+    public PickerDemoPage selectPickeremoOption() {
+        pickerDemoOption.click();
+        return new PickerDemoPage(driver);
     }
 
 

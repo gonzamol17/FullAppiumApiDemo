@@ -21,16 +21,12 @@ public class TestGetCurrentGeolocation extends AndroidBaseTest {
         hp = new HomePage(driver);
         glp = hp.selectGeoLocationDemoOption();
         hp.allowLocationOnlyThisTime();
-
         String latitude = glp.getLatitude();
         String longitude = glp.getLongitude();
         String accuracy = glp.getAccuracy();
-
         System.out.println("Latitude: " + latitude);
         System.out.println("Longitude: " + longitude);
         System.out.println("Accuracy: " + accuracy);
-
-
         Thread.sleep(2000);
 
 
